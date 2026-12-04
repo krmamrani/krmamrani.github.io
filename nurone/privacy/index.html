@@ -22,7 +22,7 @@
 <h1>NUR ONE Privacy Policy</h1>
 <p class="muted">Effective date: 4 December 2026 · App: NUR ONE (com.amraki.nurone)</p>
 
-<p>NUR ONE is a Quran, prayer times, Qibla and dhikr app. It has no user accounts, and the developer does not run any server that receives your data. This policy explains what the app keeps on your phone, what it sends to other services, and why.</p>
+<p>NUR ONE is a Quran, prayer times, Qibla and dhikr app. You can use all of it without an account. Signing in with Google is optional and only lets Premium follow you to another phone. The developer does not run its own server that receives your data. This policy explains what the app keeps on your phone, what it sends to other services, and why.</p>
 
 <h2>1. Data kept only on your phone</h2>
 <p>These stay on your device. The developer cannot see them:</p>
@@ -39,7 +39,7 @@
 <p>The app asks for approximate location to work out prayer times and the Qibla direction. Prayer times are calculated on the device. When you are online, the app also sends your coordinates to the AlAdhan prayer times service (api.aladhan.com) to check the times. The coordinates are sent only for that request, and the developer does not keep them. You can refuse location and set your city manually instead.</p>
 
 <h2>3. Quran text and recitation</h2>
-<p>Verse text is downloaded from AlQuran Cloud (api.alquran.cloud), and recitation audio is streamed from cdn.islamic.network. These requests contain no personal information, only the surah or verse requested. Like any internet request, they reveal your IP address to those services.</p>
+<p>The Arabic Quran text is built into the app (Tanzil Project, tanzil.net) and needs no connection. The English translation is downloaded from AlQuran Cloud (api.alquran.cloud), and recitation audio is streamed from cdn.islamic.network. These requests contain no personal information, only the surah or verse requested. Like any internet request, they reveal your IP address to those services.</p>
 
 <h2>4. Advertising (free version)</h2>
 <p>The free version shows ads from Google AdMob. To serve and measure ads and prevent fraud, Google may collect and process:</p>
@@ -52,31 +52,37 @@
 <p>Ads are not shown, and the ads software is not started at all, once you have Premium or an active 24-hour pass. For how Google uses this data, see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 
 <h2>5. Purchases</h2>
-<p>Premium and tips are bought through Google Play Billing. Google processes the payment; the app never sees your card or payment details. The app only receives a confirmation of what you bought, which it keeps on your device.</p>
+<p>Premium and tips are bought through Google Play Billing. Google processes the payment; the app never sees your card or payment details. RevenueCat (revenuecat.com) checks purchases for the app and keeps a record of them: a random customer ID (or your account ID if you are signed in), the products bought, the purchase token, price, currency, country and basic device information. The app keeps whether you own Premium on your device.</p>
 
-<h2>6. Notifications</h2>
+<h2>6. Optional account</h2>
+<p>If you choose Sign in with Google (Settings → Account), Firebase Authentication by Google stores your Google account's email address, name, profile picture link and a Firebase user ID. The app uses this only to link your purchases to your account. Your settings, bookmarks, prayer log and dhikr counts are not uploaded.</p>
+<p>You can delete your account at any time in the app: Settings → Account → Delete account. This permanently deletes it from Firebase. You can also ask for deletion by email (address below). Purchase records kept by Google Play and RevenueCat are retained as transaction records; to ask RevenueCat to delete them, email the developer.</p>
+
+<h2>7. Notifications</h2>
 <p>Prayer reminders, the Friday Al-Kahf reminder and the daily notification are created on your phone. No notification content is sent anywhere.</p>
 
-<h2>7. What we do not do</h2>
+<h2>8. What we do not do</h2>
 <ul>
-  <li>No account, no sign-in, no analytics or tracking tools from the developer.</li>
+  <li>No account is required, and there are no analytics or tracking tools from the developer.</li>
   <li>The developer does not sell your data or receive any personal data.</li>
   <li>All network requests use encrypted connections (HTTPS).</li>
 </ul>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>NUR ONE is not directed at children under 13, and the developer does not knowingly collect their personal information.</p>
 
-<h2>9. Third-party services</h2>
+<h2>10. Third-party services</h2>
 <table>
   <tr><th>Service</th><th>Used for</th><th>Data involved</th></tr>
   <tr><td>Google AdMob and its consent form</td><td>Ads in the free version</td><td>Advertising ID, device information, IP-based location, ad interactions</td></tr>
   <tr><td>Google Play Billing</td><td>Premium and tips</td><td>Handled by Google Play</td></tr>
+  <tr><td>RevenueCat</td><td>Checking and recording purchases</td><td>Customer ID, purchases, purchase token, price, country, device information</td></tr>
+  <tr><td>Firebase Authentication (Google)</td><td>Optional sign-in</td><td>Google email, name, profile picture link, user ID</td></tr>
   <tr><td>AlAdhan (api.aladhan.com)</td><td>Checking prayer times</td><td>Coordinates, date, calculation method</td></tr>
-  <tr><td>AlQuran Cloud and Islamic Network CDN</td><td>Quran text and recitation audio</td><td>No personal data (IP address only)</td></tr>
+  <tr><td>AlQuran Cloud and Islamic Network CDN</td><td>Quran translation and recitation audio</td><td>No personal data (IP address only)</td></tr>
 </table>
 
-<h2>10. Changes and contact</h2>
+<h2>11. Changes and contact</h2>
 <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
 <p>Questions: <a href="mailto:abdelkrim.amr@gmail.com">abdelkrim.amr@gmail.com</a></p>
 </main>
