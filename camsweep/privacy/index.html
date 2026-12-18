@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CamSweep privacy policy</title>
+<meta name="claude:search" content="The privacy policy of CamSweep, an Android app that checks a room for hidden cameras. It explains that scan results stay on the phone, what Google receives to show the app's AdMob ads, the ad choices users have, what each permission (camera, location, nearby devices, Wi-Fi, sensors) is used for, and what is kept on the phone. Dark page with a drawing of a phone whose data stays inside it.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0f14;--panel:#141a22;--line:#263040;--ink:#e6edf3;--muted:#9aa7b8;--teal:#34d3b4;--red:#ff4d5e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700}
+h2{font-size:22px;font-weight:700;margin:0 0 10px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:18px;color:var(--ink);margin-top:16px}
+.meta{color:var(--muted);font-size:14px;margin-top:8px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero svg{width:100%;height:auto;display:block}
+.pill{display:inline-block;margin-top:18px;padding:8px 14px;border-radius:999px;background:rgba(52,211,180,.14);border:1px solid var(--teal);color:var(--teal);font-weight:600}
+.perms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:6px}
+.perm{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.perm h3{margin:0 0 6px;font-size:17px;color:var(--teal)}
+.perm p{margin:0;color:var(--ink);font-size:15px}
+section+section{border-top:1px solid var(--line)}
+ul{margin:0 0 12px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+a{color:var(--teal)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-size:15px}
+footer{color:var(--muted);font-size:14px}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:420px;margin:0 auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>CamSweep privacy policy</h1>
+      <p class="lede">Every CamSweep check runs on your phone, and your scan results never leave it. The app is free and shows ads from Google AdMob: this page explains exactly what Google receives to show them, and how to limit it.</p>
+      <p class="meta">Effective 18 December 2026 (ads added in version 1.0.1) · applies to the CamSweep Android app</p>
+      <span class="pill">Your scans stay on your phone</span>
+      <nav>
+        <a href="#permissions">What each permission is for</a>
+        <a href="#ads">Ads and your choices</a>
+        <a href="#stored">What stays on the phone</a>
+        <a href="#sharing">Sharing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <svg viewBox="0 0 440 360" role="img" aria-label="A phone with camera, Wi-Fi, Bluetooth and sensor checks inside it, and a crossed-out link between those checks and the internet">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2430"/><stop offset="1" stop-color="#121821"/></linearGradient>
+      </defs>
+      <!-- cloud, crossed out -->
+      <g opacity=".85">
+        <path d="M330 92c-4-24 22-40 42-28 10-20 42-18 48 6 20 0 26 28 6 34h-90c-14-2-16-12-6-12z" fill="#1c2430" stroke="#263040" stroke-width="2"/>
+        <text x="368" y="130" fill="#9aa7b8" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">internet</text>
+      </g>
+      <path d="M248 150 C290 130 310 118 336 108" fill="none" stroke="#9aa7b8" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <g stroke="#ff4d5e" stroke-width="5" stroke-linecap="round"><line x1="280" y1="112" x2="304" y2="140"/><line x1="304" y1="112" x2="280" y2="140"/></g>
+      <!-- shadow and phone -->
+      <ellipse cx="150" cy="342" rx="100" ry="10" fill="#000" opacity=".35"/>
+      <rect x="56" y="22" width="188" height="316" rx="30" fill="url(#g)" stroke="#34d3b4" stroke-width="3"/>
+      <rect x="70" y="44" width="160" height="272" rx="18" fill="#0b0f14"/>
+      <circle cx="150" cy="33" r="4" fill="#263040"/>
+      <!-- radar -->
+      <g fill="none" stroke="#34d3b4">
+        <circle cx="150" cy="120" r="52" stroke-width="2.5"/>
+        <circle cx="150" cy="120" r="34" stroke-width="2" opacity=".6"/>
+        <circle cx="150" cy="120" r="16" stroke-width="2" opacity=".45"/>
+        <line x1="150" y1="120" x2="188" y2="84" stroke-width="3"/>
+      </g>
+      <circle cx="141" cy="88" r="6" fill="#ff4d5e"/>
+      <!-- checks inside the phone -->
+      <g font-family="Inter,sans-serif" font-size="13" fill="#e6edf3">
+        <rect x="82" y="196" width="66" height="30" rx="8" fill="#141a22" stroke="#263040"/><text x="115" y="216" text-anchor="middle">Camera</text>
+        <rect x="152" y="196" width="66" height="30" rx="8" fill="#141a22" stroke="#263040"/><text x="185" y="216" text-anchor="middle">Wi-Fi</text>
+        <rect x="82" y="232" width="66" height="30" rx="8" fill="#141a22" stroke="#263040"/><text x="115" y="252" text-anchor="middle">Bluetooth</text>
+        <rect x="152" y="232" width="66" height="30" rx="8" fill="#141a22" stroke="#263040"/><text x="185" y="252" text-anchor="middle">Sensors</text>
+        <text x="150" y="290" text-anchor="middle" fill="#34d3b4" font-weight="600">checked on the phone</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section class="band" id="permissions">
+  <div class="wrap">
+    <h2>What each permission is for</h2>
+    <p>CamSweep only asks for a permission when you open the check that needs it. You can refuse any of them; only that check stops working.</p>
+    <div class="perms">
+      <div class="perm"><h3>Camera</h3><p>Shows the live view for the lens finder and the infrared check. Frames are analysed on the phone as they arrive and are not recorded. A photo is saved only when you tap Photo, and it goes to your own gallery (Pictures › CamSweep).</p></div>
+      <div class="perm"><h3>Location</h3><p>Android lets apps list nearby Wi-Fi network names only with location access. CamSweep uses it for that list, to spot hotspots that hidden cameras create. It never reads, stores or sends where you are.</p></div>
+      <div class="perm"><h3>Nearby devices (Bluetooth)</h3><p>Lists Bluetooth devices broadcasting around you, to flag camera-like devices and tracker tags. Declared to Android as never used for location. Results are kept only while the screen is open.</p></div>
+      <div class="perm"><h3>Wi-Fi and network</h3><p>During a network scan the app talks to devices on the Wi-Fi you are connected to, looking for signs of a camera (video ports, discovery replies). The scan itself does not contact any server on the internet; the app's only internet traffic is the ads (see Ads).</p></div>
+      <div class="perm"><h3>Advertising ID</h3><p>Lets Google's ads SDK read your phone's advertising ID to choose and count ads. You can reset or delete it at any time in Android settings (see Ads).</p></div>
+      <div class="perm"><h3>Sensors</h3><p>The magnetic sensor finds hidden electronics, the motion sensor powers the lens angle test, and the light sensor checks the room is dark enough for the infrared check. Readings are used on the spot and not kept.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ads">
+  <div class="wrap">
+    <h2>Ads and your choices</h2>
+    <p>CamSweep is free, paid for by ads from Google AdMob: a banner at the bottom of most screens, a sponsored card on the home screen, an occasional full-screen ad after you finish a check or come back to the app, and an optional video you can watch to turn the other ads off for an hour. Ads are never shown over the camera view.</p>
+    <p>The ads never receive anything from your checks. Camera images, Wi-Fi and Bluetooth results, sensor readings and photos stay on the phone.</p>
+    <p>To choose, show and count ads, and to prevent ad fraud, the Google Mobile Ads SDK inside the app collects the following and sends it to Google:</p>
+    <ul>
+      <li><strong>Device identifiers:</strong> your phone's advertising ID and app set ID.</li>
+      <li><strong>Approximate location:</strong> worked out by Google from your IP address. CamSweep never gives the ads your precise location.</li>
+      <li><strong>Ad interactions:</strong> which ads were shown to you and which you tapped.</li>
+      <li><strong>Diagnostics:</strong> crash logs and performance data about the ads SDK.</li>
+    </ul>
+    <p>This data is encrypted in transit. Google uses it as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer of CamSweep does not receive it; AdMob only reports totals, such as how many ads were shown.</p>
+    <h2 style="margin-top:22px">Your ad choices</h2>
+    <ul>
+      <li>In the European Economic Area, the UK, Switzerland and other places where the law requires it, the app asks for your consent before ads may use your data. You can change your answer at any time in CamSweep's Settings, under Ad privacy choices.</li>
+      <li>You can reset or delete your advertising ID in Android settings (Settings › Privacy › Ads, or Settings › Google › Ads on some phones). With it deleted you still see ads, but they are not personalised.</li>
+      <li>In CamSweep's Settings, Hide ads for an hour turns off all other ads for an hour after you watch one short video.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="stored">
+  <div class="wrap">
+    <h2>What stays on the phone</h2>
+    <p>A few things are saved inside the app's private storage on your phone, so the app works the way you left it:</p>
+    <ul>
+      <li>Your settings (sound, vibration, sensitivity and similar).</li>
+      <li>The ticks in the hiding-place checklist.</li>
+      <li>For each Wi-Fi network you scanned: the local addresses and names of the devices found, and which ones you marked as yours, so the next scan can point out new devices.</li>
+      <li>Photos you choose to take, in your gallery.</li>
+      <li>If you watched a video to hide ads, the time until which ads stay off.</li>
+    </ul>
+    <p>None of this is sent anywhere. Clearing the app's storage in Android settings, or uninstalling the app, deletes everything except photos you saved to your gallery, which you can delete there.</p>
+  </div>
+</section>
+
+<section class="band" id="sharing">
+  <div class="wrap">
+    <h2>Sharing and third parties</h2>
+    <p>CamSweep does not sell your data. The only third party that receives data from the app is Google, through the AdMob ads SDK, as described under <a href="#ads">Ads and your choices</a>. The app has no analytics, crash-reporting or tracking code of its own, and no account.</p>
+    <h2 style="margin-top:22px">Children</h2>
+    <p>CamSweep is meant for adults (18 and over) and is not directed at children.</p>
+    <h2 style="margin-top:22px">Changes to this policy</h2>
+    <p>If the app ever changes how it handles data, this page will be updated before that version is released, with a new effective date at the top.</p>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Questions about this policy or the app: write to the developer email address shown on CamSweep's Google Play page.</p>
+    <footer>CamSweep cannot guarantee finding every hidden camera; it is a set of checks to help you look.</footer>
+  </div>
+</section>
+
+</body>
+</html>
